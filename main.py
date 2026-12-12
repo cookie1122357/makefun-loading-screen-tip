@@ -4,9 +4,9 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "Tip: adulthood is mostly answering emails while your back makes "
-    "dial-up noises; save often, hydrate, and never trust a progress "
-    "bar that says 'almost there'."
+    "Tip: real life has no autosave, the tutorial lied, and the final "
+    "boss is an email marked urgent; drink water and check your "
+    "inventory before Monday."
 )
 LIMIT = 160
 
